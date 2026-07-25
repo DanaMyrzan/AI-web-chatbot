@@ -33,7 +33,7 @@ ai-web-chatbot/
 │   └── style.css
 ├── templates/
 │   └── index.html
-├── .env
+├── .env.example
 ├── .gitignore
 ├── app.py
 ├── README.md
