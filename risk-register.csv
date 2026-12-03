@@ -1,0 +1,7 @@
+
+Risk ID,Risk Description,Likelihood,Impact,Risk Level,Mitigation Strategy,Responsible Owner
+R01,Exposure of personal information in user messages,Medium,High,High,Mask email addresses and phone numbers before sending requests to the AI model,Developer
+R02,Incorrect or misleading AI-generated responses,High,High,High,Require human review for sensitive decisions,AI Governance Team
+R03,Lack of human oversight for important decisions,Medium,High,High,Forward sensitive requests to a human reviewer,AI Governance Team
+R04,Prompt injection through malicious user input,Medium,High,High,Validate input and review application behavior against malicious prompts,Security Team
+R05,Insufficient audit records of AI-related events,High,Medium,High,Record important events with timestamps and event types,Developer
